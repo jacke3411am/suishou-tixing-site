@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="format-detection" content="telephone=no">
+  <title>随手提醒 · 技术支持</title>
+  <style>
+:root {
+  color-scheme: light dark;
+  --bg: #f5f5f7;
+  --card: #ffffff;
+  --text: #1d1d1f;
+  --muted: #6e6e73;
+  --link: #007aff;
+  --line: #d2d2d7;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #000000;
+    --card: #1c1c1e;
+    --text: #f5f5f7;
+    --muted: #a1a1a6;
+    --link: #0a84ff;
+    --line: #3a3a3c;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+}
+header, main, footer {
+  width: min(720px, calc(100% - 32px));
+  margin-left: auto;
+  margin-right: auto;
+}
+header { padding: 28px 0 8px; }
+header a {
+  color: var(--link);
+  text-decoration: none;
+  font-size: 15px;
+}
+h1 { font-size: 28px; line-height: 1.3; margin: 12px 0 8px; }
+.sub { color: var(--muted); margin: 0 0 20px; }
+main {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 28px 24px;
+  margin-bottom: 24px;
+}
+h2 { font-size: 18px; margin: 28px 0 8px; }
+h2:first-child { margin-top: 0; }
+p, li { font-size: 16px; }
+p { margin: 0 0 12px; }
+ul { margin: 0 0 12px; padding-left: 1.2em; }
+a { color: var(--link); }
+.note { color: var(--muted); font-size: 14px; }
+footer {
+  color: var(--muted);
+  font-size: 13px;
+  padding: 0 0 40px;
+}
+footer p { margin: 0 0 6px; }
+footer a { color: var(--link); text-decoration: none; }
+</style>
+</head>
+<body>
+  <header>
+    <h1>随手提醒 · 技术支持</h1>
+    <p class="sub">本地提醒工具，内容只保存在你的手机里。</p>
+  </header>
+  <main>
+    <h2>这款 App 是做什么的</h2>
+    <p>打开随手提醒，写下要做的事，选好时间，到点就会提醒你。不用注册，没有账号，提醒内容和分类都只存在这台设备上。</p>
+
+    <h2>常见问题</h2>
+    <p><strong>为什么没有收到提醒？</strong>请到 iPhone「设置」→「随手提醒」→「通知」中允许通知，并确认手机没有打开静音。</p>
+    <p><strong>我的提醒内容会不会传到网上？</strong>不会。提醒文字、时间和分类只保存在本机。卸载 App 后，这些数据会一并删除，开发者处没有副本。</p>
+    <p><strong>怎么切换语言？</strong>打开 App，进入设置，在「语言」里选择跟随系统，或手动选择简体中文、繁体中文、英语、日语、韩语。</p>
+    <p><strong>怎么管理分类？</strong>在首页右上角进入「分类管理」，可以新建、改名、改颜色或整理分类。</p>
+
+    <h2>联系我们</h2>
+    <p>如果使用中遇到问题，请发邮件到：<a href="mailto:jacke3411am@163.com">jacke3411am@163.com</a></p>
+    <p>请尽量说明：系统版本、App 版本，以及具体发生了什么，这样会更快帮到你。</p>
+
+    <h2>隐私</h2>
+    <p>请阅读<a href="privacy.html">《随手提醒隐私政策》</a>。</p>
+  </main>
+  <footer>
+    <p>随手提醒由个人开发者提供。开发者名称以 App Store 产品页显示为准。</p>
+    <p>本页面不含统计、广告或追踪脚本。</p>
+  </footer>
+</body>
+</html>
